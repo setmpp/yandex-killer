@@ -1,0 +1,17 @@
+# Logs and backups
+*.log
+hosts.bak.*
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Temp
+*.tmp
+*.bak
